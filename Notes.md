@@ -14,7 +14,7 @@ So to make SD WiFi Pro work reliably in the above scenarios
 - req 1: ESP32 code must detect the Host activity by monitoring PIN 33.
 - req 2: It must guarantee the maximum time it has the control over SD is below the threshold T1.
 
-Req 1 implementations depends on the communication mode (SPI or SD) that is used by the Host. Ideally, ESP32 should adapt to the mode automatically or implement a configuration parameter if this cannot be implemented reliably. 
+Req 1 implementations depends on the communication mode (SPI or SD) that is used by the Host. Ideally, ESP32 should adapt to the mode automatically or implement a configuration parameter if this cannot be implemented reliably. The issue with SD WifI Pro implementation is that CMD cannot be monitored. It seems that the Host activity detection can only work reliably when the Host uses SPI mode. In SD mode if the Host 
 
 Req 2 ... to be continued
 
